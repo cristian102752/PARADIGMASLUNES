@@ -13,7 +13,7 @@ Programación Orientada a Objetos en Java.
 - 07-composicion
 
 ## Autor
-Laura Daniela Cepeda Gamba
+CRISTIAN DAVID ALVARADO GUERRERO
 
 ## Objetivo
 Comprender y ejemplificar los principales paradigmas y relaciones de la POO
